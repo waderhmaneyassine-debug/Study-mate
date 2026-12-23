@@ -1,0 +1,30 @@
+{
+  "resources": {
+    "course001": {
+      "type": "PDF",
+      "title_ar": "درس التشريح",
+      "title_fr": "Cours d'anatomie",
+      "description_ar": "مورد تعليمي",
+      "description_fr": "Ressource pédagogique",
+      "institution": "ISPITS Agadir",
+      "field": "Ergothérapie",
+      "semester": "S1",
+      "module": "Anatomie",
+      "language": "fr",
+      "file_url": "https://example.com/anatomie.pdf"
+    },
+    "guide001": {
+      "type": "GUIDE",
+      "title_ar": "دليل منهجية البحث",
+      "title_fr": "Guide de méthodologie de recherche",
+      "description_ar": "خطوات إعداد البحث",
+      "description_fr": "Étapes de préparation d'un travail de recherche",
+      "institution": "Toutes les institutions",
+      "field": "Tous les domaines",
+      "semester": "",
+      "module": "Recherche",
+      "language": "fr",
+      "file_url": "https://example.com/guide.pdf"
+    }
+  }
+}
