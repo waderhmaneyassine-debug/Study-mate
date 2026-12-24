@@ -4,7 +4,8 @@ name: Build StudyMate APK
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
 
 jobs:
   build:
@@ -24,11 +25,13 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: stable
-- name: Create Android platform
+
+      - name: Create Android platform
         run: flutter create . --platforms=android
 
       - name: Install dependencies
         run: flutter pub get
+
       - name: Build APK
         run: flutter build apk --release
 
@@ -37,4 +40,3 @@ jobs:
         with:
           name: StudyMate-APK
           path: build/app/outputs/flutter-apk/app-release.apk
-
